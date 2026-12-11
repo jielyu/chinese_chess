@@ -1,0 +1,9 @@
+# Godot 4 自动生成目录
+.godot/
+
+# 编译/打包产出
+build/
+exports/
+
+# macOS
+.DS_Store
